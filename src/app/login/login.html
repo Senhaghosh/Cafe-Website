@@ -1,0 +1,54 @@
+<div class="auth-page">
+
+  <div class="auth-card">
+
+<div class="logo">
+  ☕
+</div>
+
+<h2>Welcome Back</h2>
+
+<p class="subtitle">
+  Sign in to Sip & Chill
+</p>
+
+<form (ngSubmit)="login()">
+
+  <input
+    type="email"
+    class="auth-input"
+    placeholder="Email"
+    [(ngModel)]="email"
+    name="email">
+
+  <input
+    type="password"
+    class="auth-input"
+    placeholder="Password"
+    [(ngModel)]="password"
+    name="password">
+
+  <button type="submit" class="auth-btn">
+    Login
+  </button>
+
+</form>
+
+<div class="divider">
+  <span>OR</span>
+</div>
+
+<button class="google-btn">
+  Continue with Google
+</button>
+
+<p class="switch-link">
+  Don't have an account?
+  <a routerLink="/register">
+    Register
+  </a>
+</p>
+
+  </div>
+
+</div>

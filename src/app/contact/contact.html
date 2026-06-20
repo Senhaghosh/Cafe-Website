@@ -1,0 +1,126 @@
+<section class="contact-page">
+
+  <div class="container">
+
+    <h1 class="text-center mb-5">
+      ☕ Contact Us
+    </h1>
+
+    <div class="row">
+
+
+      <div class="col-lg-5">
+
+        <div class="contact-info">
+
+          <h3>Visit Our Café</h3>
+          <a href="https://maps.app.goo.gl/payrbYYt6kgQu1Jg7" target="_blank" class="map-link">
+            City Centre Salt Lake, Kolkata, West Bengal
+          </a>
+
+          <p>
+            📞 +91 9999999999
+          </p>
+
+          <p>
+            ✉
+            <a href="mailto:sipandchill@gmail.com" class="mail-link">
+              sipandchill@gmail.com
+            </a>
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-7">
+
+        <form #contactForm="ngForm" (ngSubmit)="sendMessage(contactForm)">
+
+
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" name="name" ngModel required minlength="3"
+              #name="ngModel">
+
+            @if(name.invalid && name.touched){
+            <small class="text-danger">
+              Name must be at least 3 characters.
+            </small>
+            }
+          </div>
+
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email" name="email" ngModel required email
+              #email="ngModel">
+
+            @if(email.invalid && email.touched){
+            <small class="text-danger">
+              Please enter a valid email address.
+            </small>
+            }
+          </div>
+
+
+          <div class="mb-3">
+            <textarea rows="5" class="form-control" placeholder="Message" name="message" ngModel required minlength="10"
+              #message="ngModel">
+    </textarea>
+
+            @if(message.invalid && message.touched){
+            <small class="text-danger">
+              Message must contain at least 10 characters.
+            </small>
+            }
+          </div>
+
+          <button class="send-btn" type="submit" [disabled]="contactForm.invalid">
+
+            Send Message
+
+          </button>
+
+        </form>
+
+        @if(showSuccessPopup){
+
+        <div class="success-popup">
+
+          <div class="popup-content">
+
+            <div class="checkmark">☕</div>
+
+            <h3>Message Sent!</h3>
+
+            <p>
+              Thank you for contacting Sip & Chill.
+              We will get back to you soon.
+            </p>
+
+            <button class="popup-btn" (click)="closePopup()">
+
+              OK
+
+            </button>
+
+          </div>
+
+        </div>
+
+        }
+
+      </div>
+
+    </div>
+
+    <br>
+    <div class="map-container reveal-zoom">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.758970611493!2d88.4082462!3d22.5881164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0275e77d80e877%3A0x110955b936be866a!2sCity%20Centre%20Salt%20Lake!5e0!3m2!1sen!2sin!4v1781593250743!5m2!1sen!2sin"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" width="100%" height="450" style="border:0;" allowfullscreen=""
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+</section>

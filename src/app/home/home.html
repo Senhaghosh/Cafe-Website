@@ -1,0 +1,838 @@
+<!-- Banner -->
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="banner1.png" class="d-block w-100 banner" alt="Banner">
+    <div class="carousel-caption  d-md-block">
+        <button class="button" routerLink="/menu">
+    <span>Shop Now</span>
+</button>
+      </div>
+    </div>
+  </div>
+  <div class="custom-shape-divider-bottom-1781583240">
+    <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+    </svg>
+</div>
+</div>
+
+<!-- Categories -->
+ <section class="container reveal-zoom my-5" id="categories">
+    <h2 class="text-center mb-3">
+        TOP CATEGORIES
+    </h2>
+        <p class="text-center mb-5">Explore the Recent Most Bought Drinks This Week</p>
+
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- Mocha -->
+        <div class="col-md-4">
+
+             <div class="flip-card">
+  <div class="flip-card-inner">
+
+    <div class="flip-card-front">
+      <img [src]="'coffeemocha.jpg'" alt="Mocha Coffee" class="coffee-img">
+      <h3>Coffee Mocha</h3>
+      <p>Rich Chocolate Delight</p>
+    </div>
+
+    <div class="flip-card-back">
+      <h3>Coffee Mocha</h3>
+      <p>
+        A perfect blend of espresso,
+        steamed milk, and chocolate.
+      </p>
+
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+
+      <button class="order-btn" routerLink="/menu" (click)="goTop()">
+        Order Now
+      </button>
+    </div>
+
+  </div>
+</div>
+        </div>
+
+        <!-- Espresso Americano -->
+        <div class="col-md-4">
+
+             <div class="flip-card">
+  <div class="flip-card-inner">
+
+    <div class="flip-card-front">
+      <img [src]="'expresso.jpg'" alt="Espresso Americano" class="coffee-img">
+      <h3>Espresso Americano</h3>
+      <p>Bold & Smooth Perfection</p>
+    </div>
+
+    <div class="flip-card-back">
+      <h3>Espresso Americano</h3>
+      <p>
+        A classic blend of rich espresso and hot water,
+        delivering a smooth taste with a strong aroma.
+      </p>
+
+      <div class="rating">⭐⭐⭐⭐</div>
+
+      <button class="order-btn" routerLink="/menu" (click)="goTop()">
+        Order Now
+      </button>
+    </div>
+
+  </div>
+</div>
+        </div>
+
+        <!-- Cappuccino -->
+        <div class="col-md-4">
+             <div class="flip-card">
+  <div class="flip-card-inner">
+
+    <div class="flip-card-front">
+      <img [src]="'cappuccino.jpg'" alt="Cappuccino" class="coffee-img">
+      <h3>Cappuccino</h3>
+      <p>Creamy & Frothy Delight</p>
+    </div>
+
+    <div class="flip-card-back">
+      <h3>Cappuccino</h3>
+      <p>
+        A perfect combination of espresso, steamed milk,
+        and rich milk foam for a velvety experience.
+      </p>
+
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+
+      <button class="order-btn" routerLink="/menu" (click)="goTop()">
+        Order Now
+      </button>
+    </div>
+
+  </div>
+</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Milk Shake -->
+<section class="container reveal-zoom my-5">
+
+    <h2 class="text-center mb-3">
+        TOP MILK SHAKES
+        
+    </h2>
+    <p class="text-center mb-4">Explore the Recent Most Bought Shakes This Summer</p>
+
+    <div class="shake-scroll">
+
+        <!-- Mocha Shake -->
+        <div class="card shake-card">
+
+            <div class="img-wrapper">
+                <img [src]="'mocha.jpg'" alt="Mocha Shake">
+
+                <span class="likes-badge">
+                    ❤️ 1.2k
+                </span>
+            </div>
+
+            <div class="card-body text-center">
+                <h5 class="card-title">
+                    Mocha Shake
+                </h5>
+
+                <h6 class="price">
+                    ₹199
+                </h6>
+
+                <button class="buy-btn" routerLink="/menu" (click)="goTop()">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Lavender Shake -->
+        <div class="card shake-card">
+
+            <div class="img-wrapper">
+                <img [src]="'latte.jpg'" alt="Lavender Shake">
+
+                <span class="likes-badge">
+                    ❤️ 980
+                </span>
+            </div>
+
+            <div class="card-body text-center">
+                <h5 class="card-title">
+                    Lavender Shake
+                </h5>
+
+                <h6 class="price">
+                    ₹219
+                </h6>
+
+                <button class="buy-btn" routerLink="/menu" (click)="goTop()">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Matcha Caramel -->
+        <div class="card shake-card">
+
+            <div class="img-wrapper">
+                <img [src]="'macha.jpg'" alt="Matcha ">
+
+                <span class="likes-badge">
+                    ❤️ 1.5k
+                </span>
+            </div>
+
+            <div class="card-body text-center">
+                <h5 class="card-title">
+                    Matcha
+                </h5>
+
+                <h6 class="price">
+                    ₹249
+                </h6>
+
+                <button class="buy-btn" routerLink="/menu" (click)="goTop()">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Caramel Shake -->
+        <div class="card shake-card">
+
+            <div class="img-wrapper">
+                <img [src]="'chocolate.jpg'" alt="Chocolate Shake">
+
+                <span class="likes-badge">
+                    ❤️ 2.1k
+                </span>
+            </div>
+
+            <div class="card-body text-center">
+                <h5 class="card-title">
+                    Chocolate Shake
+                </h5>
+
+                <h6 class="price">
+                    ₹229
+                </h6>
+
+                <button class="buy-btn" routerLink="/menu" (click)="goTop()">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+        <div class="card shake-card">
+
+            <div class="img-wrapper">
+                <img [src]="'caramel.jpg'" alt="Caramel Shake">
+
+                <span class="likes-badge">
+                    ❤️ 2.1k
+                </span>
+            </div>
+
+            <div class="card-body text-center">
+                <h5 class="card-title">
+                    Caramel Shake
+                </h5>
+
+                <h6 class="price">
+                    ₹229
+                </h6>
+
+                <button class="buy-btn" routerLink="/menu" (click)="goTop()">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- Blogs -->
+
+<section class="blog-section reveal-zoom">
+  <div class="blog-header">
+    <h2 class="fw-bold">COFFEE CULTURE</h2>
+    <p>Latest News & Tips From Our Coffee Experts</p>
+  </div>
+
+  <div class="blog-container">
+    <article class="blog-card">
+      <div class="blog-image">
+        <img [src]="'coffee1.jpg'" alt="Coffee Beans">
+      </div>
+      <div class="blog-content">
+        <span class="blog-tag">Brewing</span>
+        <h3>The Perfect Pour-Over Technique</h3>
+        <p>Learn how to unlock the hidden notes in your favorite single-origin beans.</p>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-image">
+        <img [src]="'coffee2.jpg'" alt="Latte Art">
+      </div>
+      <div class="blog-content">
+        <span class="blog-tag">Lifestyle</span>
+        <h3>Latte Art for Beginners</h3>
+        <p>Simple steps to creating professional-looking hearts at home.</p>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-image">
+        <img [src]="'coffee3.jpg'" alt="Coffee Roasting">
+      </div>
+      <div class="blog-content">
+        <span class="blog-tag">Education</span>
+        <h3>Understanding Roast Profiles</h3>
+        <p>Light, medium, or dark? Discover which roast matches your palate.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Customer Reviews -->
+ <section class="container reveal-zoom my-5" id="reviews">
+
+    <h2 class="text-center fw-bold mb-4">
+        💬 Customer Reviews
+    </h2>
+
+    <div class="review-scroll">
+
+        <!-- Review 1 -->
+        <div class="card review-card">
+            <div class="card-body text-center">
+
+                <img [src]="'customer1.jpg'"
+                     alt="Customer"
+                     class="review-img">
+
+                <h5 class="review-name">
+                    Emily Johnson
+                </h5>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="review-text">
+                    The Coffee Mocha is absolutely amazing.
+                    Rich flavor, smooth texture, and excellent service.
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="card review-card">
+            <div class="card-body text-center">
+
+                <img [src]="'customer2.jpg'"
+                     alt="Customer"
+                     class="review-img">
+
+                <h5 class="review-name">
+                    Michael Brown
+                </h5>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="review-text">
+                    One of the best coffee shops I've visited.
+                    The Cappuccino was fresh and perfectly balanced.
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="card review-card">
+            <div class="card-body text-center">
+
+                <img [src]="'customer3.jpg'"
+                     alt="Customer"
+                     class="review-img">
+
+                <h5 class="review-name">
+                    Sophia Davis
+                </h5>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="review-text">
+                    The ambience is beautiful and the milk shakes
+                    are incredibly delicious. Highly recommended!
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="card review-card">
+            <div class="card-body text-center">
+
+                <img [src]="'customer4.jpg'"
+                     alt="Customer"
+                     class="review-img">
+
+                <h5 class="review-name">
+                    Daniel Wilson
+                </h5>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐☆
+                </div>
+
+                <p class="review-text">
+                    Great quality coffee and friendly staff.
+                    Espresso Americano is my favorite.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- About Us -->
+
+<section class="container reveal-zoom my-5" id="about-us">
+
+    <div class="row align-items-center g-5">
+
+        <!-- Image -->
+        <div class="col-lg-6">
+            <img [src]="'shop.jpg'"
+                 alt="About Coffee Shop"
+                 class="img-fluid rounded-4 shadow">
+        </div>
+
+        <!-- Content -->
+        <div class="col-lg-6">
+
+            <h2 class="fw-bold mb-4">
+                ☕ About Us
+            </h2>
+
+            <p class="lead">
+                Welcome to <span class="fw-bold">Sip & Chill</span>,
+                where every cup tells a story.
+            </p>
+
+            <p>
+                We are passionate about serving freshly brewed coffee,
+                handcrafted beverages, and delightful desserts in a warm
+                and inviting atmosphere. Our carefully selected beans and
+                expert brewing techniques ensure a rich and memorable
+                coffee experience for every customer.
+            </p>
+
+            <p>
+                From classic Espresso to creamy Cappuccinos and signature
+                Milk Shakes, we strive to bring people together through
+                exceptional taste and genuine hospitality.
+            </p>
+
+            <div class="row mt-4">
+
+                <div class="col-4 text-center">
+                    <h3 class="fw-bold text-warning">5+</h3>
+                    <p>Years Experience</p>
+                </div>
+
+                <div class="col-4 text-center">
+                    <h3 class="fw-bold text-warning">25k+</h3>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div class="col-4 text-center">
+                    <h3 class="fw-bold text-warning">50+</h3>
+                    <p>Coffee Varieties</p>
+                </div>
+
+            </div>
+
+            <button class="btn btn-dark learn mt-3 px-4 py-2 rounded-pill">
+                Learn More
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQS -->
+
+<section class="faq-section reveal-zoom" id="faqs">
+    <h2>Frequently Asked Questions</h2>
+
+    <details class="faq-item">
+        <summary>What types of coffee beans do you use? <span>▾</span></summary>
+        <p>We source our Arabica beans directly from small-holder farms in Chikmagalur and Coorg, ensuring premium quality and fair trade practices.</p>
+    </details>
+
+    <details class="faq-item">
+        <summary>Do you offer home delivery? <span>▾</span></summary>
+        <p>Yes! We deliver freshly roasted coffee beans and prepared beverages within a 10km radius of our cafe. Order via our website.</p>
+    </details>
+
+    <details class="faq-item">
+        <summary>Is your coffee shop pet-friendly? <span>▾</span></summary>
+        <p>Absolutely! We love furry friends. We have a dedicated outdoor seating area where pets are welcome to join you while you enjoy your brew.</p>
+    </details>
+</section>
+
+<!-- service-->
+ <section class="container reveal-zoom my-5" id="services">
+
+    <h2 class="text-center fw-bold mb-5">
+        ☕ Our Services
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card service-card text-center p-4">
+                <div class="service-icon">☕</div>
+                <h4>Premium Coffee</h4>
+                <p>
+                    Freshly brewed coffee made from the finest beans.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card service-card text-center p-4">
+                <div class="service-icon">🥤</div>
+                <h4>Milk Shakes</h4>
+                <p>
+                    Delicious handcrafted shakes with rich flavors.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card service-card text-center p-4">
+                <div class="service-icon">🚚</div>
+                <h4>Fast Delivery</h4>
+                <p>
+                    Quick and reliable doorstep delivery service.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Team -->
+
+<section class="container reveal-zoom my-5" id="team">
+
+    <h2 class="text-center fw-bold mb-5">
+        👨‍🍳 Meet Our Team
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card team-card text-center p-4">
+
+                <img [src]="'team.jpg'"
+                     class="team-img mx-auto">
+
+                <h4 class="mt-3">
+                    Diksha Singh
+                </h4>
+
+                <p class="text-muted">
+                    Head Barista
+                </p>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card team-card text-center p-4">
+
+                <img [src]="'team1.jpg'"
+                     class="team-img mx-auto">
+
+                <h4 class="mt-3">
+                    Surya
+                </h4>
+
+                <p class="text-muted">
+                    Coffee Specialist
+                </p>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card team-card text-center p-4">
+
+                <img [src]="'team2.jpg'"
+                     class="team-img mx-auto">
+
+                <h4 class="mt-3">
+                    Puja Mehta
+                </h4>
+
+                <p class="text-muted">
+                    Store Manager
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- form -->
+
+<section class="container reveal-zoom my-5" id="feedback">
+
+    <h2 class="text-center fw-bold mb-4">
+        💬 Customer Feedback
+    </h2>
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+           <form #feedbackForm="ngForm" (ngSubmit)="submitReview(feedbackForm)">
+
+  <div class="mb-3">
+    <label class="form-label">Full Name</label>
+
+    <input
+      type="text"
+      class="form-control"
+      name="name"
+      ngModel
+      required
+      minlength="3"
+      #name="ngModel">
+
+    <div class="text-danger mt-1"
+         *ngIf="name.invalid && name.touched">
+
+      <small *ngIf="name.errors?.['required']">
+        Name is required
+      </small>
+
+      <small *ngIf="name.errors?.['minlength']">
+        Minimum 3 characters required
+      </small>
+
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Email</label>
+
+    <input
+      type="email"
+      class="form-control"
+      name="email"
+      ngModel
+      required
+      email
+      #email="ngModel">
+
+    <div class="text-danger mt-1"
+         *ngIf="email.invalid && email.touched">
+
+      <small *ngIf="email.errors?.['required']">
+        Email is required
+      </small>
+
+      <small *ngIf="email.errors?.['email']">
+        Enter a valid email
+      </small>
+
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Rating</label>
+
+    <select
+      class="form-select"
+      name="rating"
+      ngModel
+      required
+      #rating="ngModel">
+
+      <option value="">Choose Rating</option>
+      <option>⭐⭐⭐⭐⭐ Excellent</option>
+      <option>⭐⭐⭐⭐ Very Good</option>
+      <option>⭐⭐⭐ Good</option>
+      <option>⭐⭐ Average</option>
+      <option>⭐ Poor</option>
+
+    </select>
+
+    <div class="text-danger mt-1"
+         *ngIf="rating.invalid && rating.touched">
+
+      <small>
+        Please select a rating
+      </small>
+
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Review</label>
+
+    <textarea
+      rows="5"
+      class="form-control"
+      name="review"
+      ngModel
+      required
+      minlength="20"
+      #review="ngModel">
+    </textarea>
+
+    <div class="text-danger mt-1"
+         *ngIf="review.invalid && review.touched">
+
+      <small *ngIf="review.errors?.['required']">
+        Review is required
+      </small>
+
+      <small *ngIf="review.errors?.['minlength']">
+        Review must contain at least 20 characters
+      </small>
+
+    </div>
+  </div>
+
+  <button
+    type="submit"
+    class="btn btn-dark cust rounded-pill px-4"
+    [disabled]="feedbackForm.invalid">
+
+    Submit Review
+
+  </button>
+
+</form>
+
+        </div>
+
+    </div>
+
+</section>
+
+@if(showSuccessPopup){
+
+<div class="success-popup">
+
+    <div class="popup-content">
+
+        <div class="checkmark">
+            ✅
+        </div>
+
+        <h3>Thank You!</h3>
+
+        <p>
+            Your feedback has been submitted successfully.
+            We appreciate your review ☕
+        </p>
+
+        <button
+            class="popup-btn"
+            (click)="closePopup()">
+
+            Close
+
+        </button>
+
+    </div>
+
+</div>
+
+}
+
+<!-- Map -->
+
+<div class="map-container reveal-zoom" id="map">
+    <iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.758970611493!2d88.4082462!3d22.5881164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0275e77d80e877%3A0x110955b936be866a!2sCity%20Centre%20Salt%20Lake!5e0!3m2!1sen!2sin!4v1781593250743!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+       
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+
+@if (showLoginPopup){
+
+<div class="login-popup">
+
+  <div class="popup-card">
+
+    <h2>☕ Welcome to Sip & Chill</h2>
+
+    <p>
+      Login to order coffee, save favorites and create blogs.
+    </p>
+
+    <button class="login-btn" routerLink="/login">
+      Login
+    </button>
+
+    <button class="register-btn" routerLink="/register">
+      Register
+    </button>
+
+    <button class="browse-btn" (click)="showLoginPopup = false">
+      Continue Browsing
+    </button>
+
+  </div>
+
+</div>
+
+}

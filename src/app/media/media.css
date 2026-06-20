@@ -1,0 +1,45 @@
+.gallery-card{
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.gallery-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.08);
+}
+.media-page{
+    background: #f8f8f8;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.reveal-zoom{
+    opacity: 0;
+    transform: scale(0.8);
+
+    animation-name: zoomIn;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    animation-timeline: view();
+    animation-range: entry 10% cover 40%;
+}
+
+@keyframes zoomIn{
+
+    0%{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
+}

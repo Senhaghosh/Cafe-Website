@@ -1,0 +1,246 @@
+<section class="menu-page">
+
+  <button class="cart-float-btn" (click)="toggleCart()">
+    🛒
+    @if(cartCount > 0){
+      <span class="cart-badge">{{ cartCount }}</span>
+    }
+  </button>
+
+  <div class="menu-header">
+    <h1>☕ Sip & Chill Menu</h1>
+
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search coffee, shakes..."
+        [(ngModel)]="searchText"
+      />
+    </div>
+  </div>
+
+  <div class="categories">
+    <button
+      [class.active]="selectedCategory === 'All'"
+      (click)="filterCategory('All')">
+      All
+    </button>
+
+    <button
+      [class.active]="selectedCategory === 'Coffee'"
+      (click)="filterCategory('Coffee')">
+      Coffee
+    </button>
+
+    <button
+      [class.active]="selectedCategory === 'Milkshakes'"
+      (click)="filterCategory('Milkshakes')">
+      Milkshakes
+    </button>
+
+    <button
+      [class.active]="selectedCategory === 'Cold Drinks'"
+      (click)="filterCategory('Cold Drinks')">
+      Cold Drinks
+    </button>
+
+    <button
+      [class.active]="selectedCategory === 'Desserts'"
+      (click)="filterCategory('Desserts')">
+      Desserts
+    </button>
+  </div>
+
+  @if (filteredItems.length > 0) {
+
+    <div class="menu-grid">
+
+      @for (item of filteredItems; track item.name) {
+
+        <div class="food-card reveal-zoom">
+
+          <div class="image-wrapper">
+            <img [src]="item.image" [alt]="item.name">
+
+            <span class="rating">
+              ★ {{ item.rating }}
+            </span>
+          </div>
+
+          <div class="food-info">
+
+            <div class="title-row">
+              <h3>{{ item.name }}</h3>
+              <span class="price">₹{{ item.price }}</span>
+            </div>
+
+            <p>{{ item.description }}</p>
+
+            <button
+              class="add-btn"
+              (click)="addToCart(item)">
+              + Add
+            </button>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  } @else {
+
+    <div class="no-results">
+      <h2>No Results Found 😔</h2>
+      <p>We couldn't find any item matching your search.</p>
+    </div>
+
+  }
+
+  @if(showCart){
+
+    <div class="cart-popup">
+
+      <div class="cart-header">
+        <h3>🛒 Your Cart</h3>
+
+        <button class="close-btn" (click)="toggleCart()">
+          ✖
+        </button>
+      </div>
+
+      @if(cart.length > 0){
+
+        @for(item of cart; track item.name){
+
+          <div class="cart-item">
+
+            <div>
+              <h6>{{ item.name }}</h6>
+              <small>₹{{ item.price }}</small>
+            </div>
+
+            <div class="qty-box">
+              <button (click)="removeFromCart(item)">−</button>
+
+              <span>{{ item.quantity }}</span>
+
+              <button (click)="addToCart(item)">+</button>
+            </div>
+
+          </div>
+
+        }
+
+        <hr>
+
+<div class="cart-summary">
+
+  <!-- Coupon Section -->
+
+  <div class="coupon-section">
+
+    <input
+      type="text"
+      class="coupon-input"
+      placeholder="Enter Coupon Code"
+      [(ngModel)]="couponCode">
+
+    <button
+      class="apply-btn"
+      (click)="applyCoupon()">
+
+      Apply
+
+    </button>
+
+  </div>
+
+ <div class="offer-box">
+
+  <h6>🎁 Available Offers</h6>
+
+  <div class="offer-card">
+    <div>
+      <strong>COFFEE10</strong>
+      <p>Get ₹10 OFF on any coffee order</p>
+    </div>
+  </div>
+
+  <div class="offer-card">
+    <div>
+      <strong>SIP20</strong>
+      <p>Get ₹20 OFF on orders above ₹299</p>
+    </div>
+  </div>
+
+  <div class="offer-card">
+    <div>
+      <strong>WELCOME50</strong>
+      <p>Flat ₹50 OFF for new customers</p>
+    </div>
+  </div>
+
+</div>
+
+  @if(discount > 0){
+
+    <small class="coupon-success">
+      Coupon Applied! ₹{{ discount }} OFF 🎉
+    </small>
+
+  }
+
+  <hr>
+
+  <!-- Order Summary -->
+
+  <div class="summary-row">
+    <span>Subtotal</span>
+    <span>₹{{ getTotal() }}</span>
+  </div>
+
+  <div class="summary-row">
+    <span>Discount</span>
+    <span>-₹{{ discount }}</span>
+  </div>
+
+  <div class="summary-row">
+    <span>Delivery Fee</span>
+    <span>₹40</span>
+  </div>
+
+  <hr>
+
+  <div class="summary-row grand-total">
+    <span>Total</span>
+    <span>
+      ₹{{ getTotal() - discount + 40 }}
+    </span>
+  </div>
+
+  <button
+    class="checkout-btn"
+    [routerLink]="['/checkout']">
+
+    Proceed to Checkout
+
+  </button>
+
+</div>
+
+      } @else {
+
+        <p class="empty-cart">
+          Your cart is empty 🛍️
+        </p>
+
+      }
+
+    </div>
+
+  }
+
+</section>

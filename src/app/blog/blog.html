@@ -1,0 +1,156 @@
+<section class="blog-page">
+
+    <div class="container">
+
+        <div class="blog-header">
+
+            <h1>☕ Coffee Blogs</h1>
+
+            <button
+                class="create-btn"
+                (click)="openCreatePopup()">
+
+                + Create Blog
+
+            </button>
+
+        </div>
+
+        <div class="row g-4">
+
+            @for(blog of blogs; track blog.title){
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="blog-card">
+
+                    <img
+                        [src]="blog.image"
+                        [alt]="blog.title">
+
+                    <div class="blog-content">
+
+                        <h4>{{blog.title}}</h4>
+
+                        <small>
+                            By {{blog.author}}
+                        </small>
+
+                        <p>
+                            {{blog.content}}
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+@if(showCreatePopup){
+
+<div class="popup-overlay">
+
+    <div class="popup-card">
+
+        <h3>Create Blog</h3>
+
+        <form
+            #blogForm="ngForm"
+            (ngSubmit)="createPost(blogForm)">
+
+            <input
+                type="text"
+                class="form-control mb-3"
+                placeholder="Blog Title"
+                name="title"
+                ngModel
+                required>
+
+            <input
+                type="text"
+                class="form-control mb-3"
+                placeholder="Author Name"
+                name="author"
+                ngModel
+                required>
+
+            <input
+                type="text"
+                class="form-control mb-3"
+                placeholder="Image URL"
+                name="image"
+                ngModel
+                required>
+
+            <textarea
+                rows="4"
+                class="form-control mb-3"
+                placeholder="Blog Content"
+                name="content"
+                ngModel
+                required>
+            </textarea>
+
+            <button
+                class="publish-btn"
+                type="submit">
+
+                Publish
+
+            </button>
+
+            <button
+                type="button"
+                class="cancel-btn"
+                (click)="closeCreatePopup()">
+
+                Cancel
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+}
+
+
+@if(showSuccessPopup){
+
+<div class="success-popup">
+
+    <div class="success-card">
+
+        <div class="success-icon">
+            📝
+        </div>
+
+        <h3>Blog Published!</h3>
+
+        <p>
+            Your blog has been posted successfully.
+        </p>
+
+        <button
+            class="ok-btn"
+            (click)="closeSuccessPopup()">
+
+            OK
+
+        </button>
+
+    </div>
+
+</div>
+
+}

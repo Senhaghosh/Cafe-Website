@@ -1,0 +1,68 @@
+<nav class="navbar navbar-expand-lg custom-nav">
+  <div class="container-fluid ">
+      <img [src]="'logo.png'" alt="Logo" width="78" height="64" class="d-inline-block align-text-top me-5 mb-2 logo">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse navexpand" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link active fs-5 me-4" data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent" aria-current="page" routerLink="/" (click)="goTop()">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fs-5 me-4" data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent" routerLink="/menu" (click)="goTop()">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fs-5 me-4" data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent" routerLink="/blog" (click)="goTop()">Blog</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active fs-5 me-4" data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent" routerLink="/media" (click)="goTop()">Media</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active fs-5 me-4" data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent" routerLink="/contact" (click)="goTop()">Contact</a>
+        </li>
+      </ul>
+      <div class="search-wrapper">
+
+  <input
+    type="text"
+    placeholder="Search coffee, blogs..."
+    [(ngModel)]="searchText"
+    (input)="onSearch()"
+    class="search-input">
+
+  <span class="search-icon">
+    🔍
+  </span>
+
+  @if(filteredSuggestions.length > 0){
+
+    <div class="search-dropdown">
+
+      @for(item of filteredSuggestions; track item.name){
+
+        <div
+          class="search-item"
+          (click)="selectSuggestion(item)">
+
+          {{ item.name }}
+
+        </div>
+
+      }
+
+    </div>
+
+  }
+
+</div>
+    </div>
+  </div>
+ 
+</nav>
+

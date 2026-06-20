@@ -1,0 +1,50 @@
+<section class="media-page container py-5 ">
+<section class="media-page container py-5 reveal-zoom">
+    <h1 class="text-center mt-1 mb-5">
+        📸 Coffee Gallery
+    </h1>
+
+    <div class="row g-4">
+
+        <div class="col-md-4"
+             *ngFor="let image of images">
+
+            <div class="gallery-card">
+
+                <img [src]="image">
+
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+<section class="media-page container py-5 mt-5">
+    <h2 class="text-center mt-1 mb-5 reveal-zoom">
+        🎥 Coffee Videos
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-6">
+
+            <video controls width="100%">
+                <source [src]="'coffee.mp4'"
+                        type="video/mp4">
+            </video>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <video controls width="100%">
+                <source [src]="'barista.mp4'"
+                        type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+    </section>
+
+</section>
