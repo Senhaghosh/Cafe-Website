@@ -14,6 +14,7 @@ export class Checkout {
   showPopup = false;
 
   paymentMethod = '';
+  popupPaymentMethod = '';
 
   upiId = '';
 
@@ -87,6 +88,7 @@ export class Checkout {
 
     }
 
+    this.popupPaymentMethod = this.paymentMethod;
     this.showPopup = true;
 
     form.resetForm();
