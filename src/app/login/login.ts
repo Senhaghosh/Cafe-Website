@@ -23,8 +23,8 @@ export class Login {
   login() {
 
     if (
-      this.email === 'admin@sipandchill.com' &&
-      this.password === 'coffee123'
+      this.email === '' &&
+      this.password === ''
     ) {
 
       this.auth.login();

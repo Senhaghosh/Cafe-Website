@@ -3,6 +3,8 @@ import { FormsModule, NgForm } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { Auth } from '../services/auth';
+import { AfterViewInit, ElementRef, ViewChild } from '@angular/core';
+
 
 @Component({
   selector: 'app-home',
@@ -11,7 +13,7 @@ import { Auth } from '../services/auth';
   templateUrl: './home.html',
   styleUrls: ['./home.css'],
 })
-export class Home implements OnInit {
+export class Home implements OnInit,AfterViewInit {
 
   showSuccessPopup = false;
 
@@ -58,4 +60,31 @@ ngOnInit() {
     window.scrollTo(0, 0);
   }
 
-}
+
+  @ViewChild('videoPlayer')
+  video!: ElementRef<HTMLVideoElement>;
+
+  ngAfterViewInit(): void {
+    const video = this.video.nativeElement;
+    video.muted = true;
+
+    video.play().catch(err => {
+      console.log('Autoplay blocked:', err);
+    });
+
+}}
+
+// export class Home implements AfterViewInit {
+
+//   @ViewChild('videoPlayer')
+//   video!: ElementRef<HTMLVideoElement>;
+
+//   ngAfterViewInit(): void {
+//     const video = this.video.nativeElement;
+//     video.muted = true;
+
+//     video.play().catch(err => {
+//       console.log('Autoplay blocked:', err);
+//     });
+//   }
+// }

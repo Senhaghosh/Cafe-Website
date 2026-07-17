@@ -3,7 +3,7 @@
 <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="banner1.png" class="d-block w-100 banner" alt="Banner">
+      <img [src]="'banner.png'" class="d-block w-100 banner" alt="Banner">
     <div class="carousel-caption  d-md-block">
         <button class="button" routerLink="/menu">
     <span>Shop Now</span>
@@ -315,7 +315,7 @@
 </section>
 
 <!-- Customer Reviews -->
- <section class="container reveal-zoom my-5" id="reviews">
+ <section class="container reveal-zoom my-5 review-section" id="reviews">
 
     <h2 class="text-center fw-bold mb-4">
         💬 Customer Reviews
@@ -420,6 +420,7 @@
         </div>
 
     </div>
+    <div class="fade-right"></div>
 
 </section>
 
@@ -498,27 +499,65 @@
     <h2>Frequently Asked Questions</h2>
 
     <details class="faq-item">
-        <summary>What types of coffee beans do you use? <span>▾</span></summary>
+        <summary>What types of coffee beans do you use? <span>+</span></summary>
         <p>We source our Arabica beans directly from small-holder farms in Chikmagalur and Coorg, ensuring premium quality and fair trade practices.</p>
     </details>
 
     <details class="faq-item">
-        <summary>Do you offer home delivery? <span>▾</span></summary>
+        <summary>Do you offer home delivery? <span>+</span></summary>
         <p>Yes! We deliver freshly roasted coffee beans and prepared beverages within a 10km radius of our cafe. Order via our website.</p>
     </details>
 
     <details class="faq-item">
-        <summary>Is your coffee shop pet-friendly? <span>▾</span></summary>
+        <summary>Is your coffee shop pet-friendly? <span>+</span></summary>
         <p>Absolutely! We love furry friends. We have a dedicated outdoor seating area where pets are welcome to join you while you enjoy your brew.</p>
     </details>
+
+    <details class="faq-item">
+    <summary>
+        Can I customize my coffee order?
+        <span>+</span>
+    </summary>
+
+    <p>
+        Absolutely! You can customize your drink by choosing your preferred milk, sweetness level, extra espresso shots, syrups, whipped cream, and more.
+    </p>
+</details>
+
+<details class="faq-item">
+    <summary>
+        Do you offer takeaway and home delivery?
+        <span>+</span>
+    </summary>
+
+    <p>
+        Yes! We provide both takeaway and fast home delivery. Orders are usually delivered within 20–30 minutes, depending on your location.
+    </p>
+</details>
+
+<details class="faq-item">
+    <summary>
+        Are your coffee beans freshly roasted?
+        <span>+</span>
+    </summary>
+
+    <p>
+        Yes. We use freshly roasted, premium-quality coffee beans sourced from trusted farms to ensure every cup delivers a rich aroma and exceptional flavor.
+    </p>
+</details>
+
 </section>
 
-<!-- service-->
- <section class="container reveal-zoom my-5" id="services">
 
-    <h2 class="text-center fw-bold mb-5">
+<div class="team-separator">
+    <span>Our Services</span>
+</div>
+<!-- service-->
+ <section class="container reveal-zoom my-5" id="services-section">
+
+    <!-- <h2 class="text-center fw-bold mb-5">
         ☕ Our Services
-    </h2>
+    </h2> -->
 
     <div class="row g-4">
 
@@ -556,65 +595,163 @@
 
 </section>
 
+
+<!-- <div class="team-separator">
+    <span>👨‍🍳 Meet Our Experts</span>
+</div> -->
+
 <!-- Team -->
 
-<section class="container reveal-zoom my-5" id="team">
+<section class="container reveal-zoom my-5 team-section" id="team">
 
-    <h2 class="text-center fw-bold mb-5">
-        👨‍🍳 Meet Our Team
-    </h2>
+    <div class="team-title">
 
-    <div class="row g-4">
+        <h2>👨‍🍳 Meet Our Experts</h2>
 
-        <div class="col-md-4">
-            <div class="card team-card text-center p-4">
+        <p>
+            Passionate coffee professionals dedicated to serving every cup with perfection.
+        </p>
 
-                <img [src]="'team.jpg'"
-                     class="team-img mx-auto">
+    </div>
 
-                <h4 class="mt-3">
-                    Diksha Singh
-                </h4>
+    <div class="row g-4 justify-content-center">
 
-                <p class="text-muted">
-                    Head Barista
-                </p>
+        <!-- Team Member 1 -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="team-card">
+
+                <img [src]="'team.jpg'" class="team-img">
+
+                <div class="team-content">
+
+                    <h4>Diksha Singh</h4>
+
+                    <h6>Head Barista</h6>
+
+                    <div class="team-info">
+
+                        <p>⭐ 5+ Years Experience</p>
+
+                        <p>☕ Latte Art Specialist</p>
+
+                        <p>📍 Kolkata Branch</p>
+
+                    </div>
+
+                    <p class="team-quote">
+
+                        "Creating coffee is creating happiness."
+
+                    </p>
+
+                    <div class="team-social">
+
+                        <i class="bi bi-instagram"></i>
+
+                        <i class="bi bi-facebook"></i>
+
+                        <i class="bi bi-linkedin"></i>
+
+                    </div>
+
+                </div>
 
             </div>
+
         </div>
 
-        <div class="col-md-4">
-            <div class="card team-card text-center p-4">
+        <!-- Team Member 2 -->
 
-                <img [src]="'team1.jpg'"
-                     class="team-img mx-auto">
+        <div class="col-lg-4 col-md-6">
 
-                <h4 class="mt-3">
-                    Surya
-                </h4>
+            <div class="team-card">
 
-                <p class="text-muted">
-                    Coffee Specialist
-                </p>
+                <img [src]="'team1.jpg'" class="team-img">
+
+                <div class="team-content">
+
+                    <h4>Surya</h4>
+
+                    <h6>Coffee Specialist</h6>
+
+                    <div class="team-info">
+
+                        <p>⭐ 4+ Years Experience</p>
+
+                        <p>☕ Espresso Expert</p>
+
+                        <p>📍 Mumbai Branch</p>
+
+                    </div>
+
+                    <p class="team-quote">
+
+                        "Every espresso tells a unique story."
+
+                    </p>
+
+                    <div class="team-social">
+
+                        <i class="bi bi-instagram"></i>
+
+                        <i class="bi bi-facebook"></i>
+
+                        <i class="bi bi-linkedin"></i>
+
+                    </div>
+
+                </div>
 
             </div>
+
         </div>
 
-        <div class="col-md-4">
-            <div class="card team-card text-center p-4">
+        <!-- Team Member 3 -->
 
-                <img [src]="'team2.jpg'"
-                     class="team-img mx-auto">
+        <div class="col-lg-4 col-md-6">
 
-                <h4 class="mt-3">
-                    Puja Mehta
-                </h4>
+            <div class="team-card">
 
-                <p class="text-muted">
-                    Store Manager
-                </p>
+                <img [src]="'team2.jpg'" class="team-img">
+
+                <div class="team-content">
+
+                    <h4>Puja Mehta</h4>
+
+                    <h6>Store Manager</h6>
+
+                    <div class="team-info">
+
+                        <p>⭐ 8+ Years Experience</p>
+
+                        <p>☕ Customer Experience</p>
+
+                        <p>📍 Delhi Branch</p>
+
+                    </div>
+
+                    <p class="team-quote">
+
+                        "Hospitality begins with a warm smile."
+
+                    </p>
+
+                    <div class="team-social">
+
+                        <i class="bi bi-instagram"></i>
+
+                        <i class="bi bi-facebook"></i>
+
+                        <i class="bi bi-linkedin"></i>
+
+                    </div>
+
+                </div>
 
             </div>
+
         </div>
 
     </div>
